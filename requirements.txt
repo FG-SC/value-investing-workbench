@@ -1,0 +1,23 @@
+# Value Investing Workbench - Streamlit Cloud Dependencies
+# Python 3.9+
+
+# Core
+streamlit>=1.28.0
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.11.0
+
+# Data storage
+pyarrow>=14.0.0  # For parquet support
+
+# Visualization
+plotly>=5.18.0
+
+# Financial data (benchmarks)
+yfinance>=0.2.33
+
+# HTTP requests (for yfinance)
+requests>=2.31.0
+
+# Date handling
+python-dateutil>=2.8.2
